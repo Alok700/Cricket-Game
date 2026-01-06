@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bat Ball Stump | Cricket Game</title>
+<link rel="stylesheet" href="cricket.css">
+
+</head>
+
+<body>
+
+<div class="game-container">
+  <h1>🏏 Bat Ball Stump</h1>
+
+  <div class="choices">
+    <button onclick="playGame('Bat')">Bat</button>
+    <button onclick="playGame('Ball')">Ball</button>
+    <button onclick="playGame('Stump')">Stump</button>
+  </div>
+
+  <div class="result-box">
+    <p id="userMove">Choose your move</p>
+    <p id="computerMove"></p>
+    <p id="result"></p>
+  </div>
+
+  <div class="score-board">
+    <div class="score">Wins: <span id="wins">0</span></div>
+    <div class="score">Losses: <span id="losses">0</span></div>
+    <div class="score">Ties: <span id="ties">0</span></div>
+  </div>
+
+  <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+
+  <footer>Made with ❤️ using JavaScript</footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

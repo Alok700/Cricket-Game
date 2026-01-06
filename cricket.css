@@ -1,0 +1,104 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+  }
+
+  .game-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  }
+
+  h1 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #ffd369;
+  }
+
+  .choices {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
+  .choices button {
+    flex: 1;
+    margin: 5px;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #00adb5;
+    color: #fff;
+    transition: all 0.3s ease;
+  }
+
+  .choices button:hover {
+    background: #00cfcf;
+    transform: translateY(-3px);
+  }
+
+  .result-box {
+    margin-top: 15px;
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .result-box p {
+    margin: 6px 0;
+    font-size: 15px;
+  }
+
+  .score-board {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+  }
+
+  .score {
+    flex: 1;
+    background: rgba(255,255,255,0.15);
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  .reset-btn {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    background: #ff4c4c;
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+  }
+
+  .reset-btn:hover {
+    background: #ff6b6b;
+  }
+
+  footer {
+    margin-top: 15px;
+    font-size: 12px;
+    opacity: 0.7;
+  }
